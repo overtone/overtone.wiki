@@ -135,3 +135,11 @@ The two primary rates are audio rate and control rate, `:ar` and `:kr`.  Audio r
 runs at the rate of your audio card, and control rate runs at about 1/60 of that
 speed, so for signals that are just controlling a value rather than outputting
 audio you can save wasted CPU by using `:kr`.
+
+Where to go from here
+=====================
+That's it! That's all Overtone does. Just kidding :) As you'll discover, Overtone can do a lot of things, and so naturally there a lot of functions that it comes with. The [cheat sheet](https://github.com/overtone/overtone/raw/master/docs/cheatsheet/overtone-cheat-sheet.pdf) is a good resource for knowing what's available in what context, but will likely be overwhelming. While there are other topics in the wiki that you can look over, you may find it more actionable to look over through the "getting started" [examples](https://github.com/overtone/overtone/tree/master/src/overtone/examples/getting_started) and try them out for yourself. If you find a function that looks particularly interesting, you can look up the documentation for it by using the `doc` function. For instance, we might want to look up what `definst` does and how it's used:
+
+```clj
+> (doc definst)
+```
