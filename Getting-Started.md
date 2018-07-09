@@ -50,7 +50,7 @@ The `saw` function represents a unit-generator, or **ugen** (sounds like "you je
 * noise ugens
 * binary ugens
 * pan ugens
-* filter ugens
+* [[filter ugens|Filters]]
 * line ugens
 
 You can also look up the documentation for any ugen function from the REPL:
