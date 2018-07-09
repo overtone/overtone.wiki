@@ -43,7 +43,17 @@ Let's make use of it (warning: you might want to turn down your sound, as this w
 
 As we can see, synth trigger functions return an ID that can be used to modify or kill instances. However, we can also use a reference to the synth itself.
 
-The `saw` function represents a unit-generator, or **ugen** (sounds like "you jen"). These are the basic building blocks for creating synthesizers, and they can generate or process both audio and control signals. There are other kinds of ugens besides saw, which you can find on the [SuperCollider documentation](http://danielnouri.org/docs/SuperColliderHelp/UGens/UGens.html). Besides this, we can also look up the documentation for any ugen function from the REPL:
+The `saw` function represents a unit-generator, or **ugen** (sounds like "you jen"). These are the basic building blocks for creating synthesizers, and they can generate or process both audio and control signals. There are tons of other kinds of ugens besides `saw`. There is a complete list given on the [cheat sheet](https://github.com/overtone/overtone/raw/master/docs/cheatsheet/overtone-cheat-sheet.pdf), but the ones you might more useful than others in your Overtone journey are:
+
+* [[oscillator and envelope ugens|Oscillators]]
+* fixed frequency oscillator ugens
+* noise ugens
+* binary ugens
+* pan ugens
+* filter ugens
+* line ugens
+
+You can also look up the documentation for any ugen function from the REPL:
 
 ```
 > (odoc saw)
@@ -62,7 +72,7 @@ overtone.live/saw
   Default rate: :ar
 ```
 
-The last instrument we created played at an immutable frequency of 220 Hz. To make this customizable, we can have our instrument take an argument:
+Getting back to our example, the last instrument we created played at an immutable frequency of 220 Hz. To make this customizable, we can have our instrument take an argument:
 
 ```clj
 > (definst bar [freq 220] (saw freq))
