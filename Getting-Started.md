@@ -3,7 +3,7 @@ Before you start, please note that like many pieces of music software, Overtone 
 First, you will need to already be somewhat familiar with the following:
 
 * Using a **command line environment** for your system.  You will need to perform basic UNIX or DOS commands to set up and run Overtone.
-* The **[Clojure](http://clojure.org/) language and environment** (e.g. [Leiningen](http://leiningen.org/) and the REPL). Overtone is written in Clojure, and having a cursory understanding of the syntax as well as basic data structures such as numbers, symbols, vectors, and hashes will go a long way. Also, while it is possible to merely play around with Clojure within a REPL, in order to create sounds that you can save and play back, you'll need to how to create a Clojure project with Leiningen.
+* The **[Clojure](http://clojure.org/) language and environment** (e.g. [Leiningen](http://leiningen.org/) and the REPL). Overtone is written in Clojure, and having a cursory understanding of the syntax as well as basic data structures such as numbers, symbols, vectors, hashes, and functions will go a long way. Also, while it is possible to merely play around with Clojure within a REPL, in order to create sounds that you can save and play back, you'll need to how to create a Clojure project with Leiningen.
 * Using a **text editor or IDE** to write code. Overtone can be used with Sublime, Emacs, Vi, Eclipse with CounterClockwise, and other environments.
 
 Besides this, there are other topics that you may wish to study in order to use Overtone effectively:
