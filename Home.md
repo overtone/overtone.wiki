@@ -35,7 +35,7 @@ If you see any errors/issues/omissions, please feel free to fix/add things - we'
 * [[fx chains]]
 
 #### Instruments and I/O:
-* [[buffers and audio files]]
+* [[samples, buffers and audio files]]
 * [[midi]]
 * [[recording]]
 * [[screencasting]]
