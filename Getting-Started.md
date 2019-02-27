@@ -3,7 +3,7 @@ Before you start, please note that like many pieces of music software, Overtone 
 First, you will need to already be somewhat familiar with the following:
 
 * Using a **command line environment** for your system.  You will need to perform basic UNIX or DOS commands to set up and run Overtone.
-* The **[Clojure](http://clojure.org/) language and environment** (e.g. [Leiningen](http://leiningen.org/) and the REPL). Overtone is written in Clojure, and having a cursory understanding of the syntax as well as basic data structures such as numbers, symbols, vectors, hashes, and functions will go a long way. Also, while it is possible to merely play around with Clojure within a REPL, in order to create sounds that you can save and play back, you'll need to how to create a Clojure project with Leiningen.
+* The **[Clojure](http://clojure.org/) language and environment** (e.g. [Leiningen](http://leiningen.org/) and the REPL). Overtone is written in Clojure, and having a cursory understanding of the syntax as well as basic data structures such as numbers, symbols, vectors, hashes, and functions will go a long way. Also, while it is possible to merely play around with Clojure within a REPL, in order to create sounds that you can save and play back, you'll need to know how to create a Clojure project with Leiningen.
 * Using a **text editor or IDE** to write code. Overtone can be used with Sublime, Emacs, Vi, Eclipse with CounterClockwise, and other environments.
 
 Besides this, there are other topics that you may wish to study in order to use Overtone effectively:
@@ -43,7 +43,7 @@ Let's make use of it (warning: you might want to turn down your sound, as this w
 
 As we can see, synth trigger functions return an ID that can be used to modify or kill instances. However, we can also use a reference to the synth itself.
 
-The `saw` function represents a unit-generator, or **ugen** (sounds like "you jen"). These are the basic building blocks for creating synthesizers, and they can generate or process both audio and control signals. There are tons of other kinds of ugens besides `saw`. There is a complete list given on the [cheat sheet](https://github.com/overtone/overtone/raw/master/docs/cheatsheet/overtone-cheat-sheet.pdf), but the ones you might more useful than others in your Overtone journey are:
+The `saw` function represents a unit-generator, or **ugen** (sounds like "you jen"). These are the basic building blocks for creating synthesizers, and they can generate or process both audio and control signals. There are tons of other kinds of ugens besides `saw`. There is a complete list given on the [cheat sheet](https://github.com/overtone/overtone/raw/master/docs/cheatsheet/overtone-cheat-sheet.pdf), but the ones you might find more useful than others in your Overtone journey are:
 
 * [[oscillator and envelope ugens|Oscillators]]
 * fixed frequency oscillator ugens
