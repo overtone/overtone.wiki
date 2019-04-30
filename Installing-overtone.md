@@ -17,7 +17,7 @@ On your terminal, type the following:
 ```sh
 $ lein new tutorial
 ```
-This will create you a new project directory structure skeleton within which to place your music code.
+This will create for you a new project directory structure skeleton within which to place your music code.
 
 ### Pull in Dependencies
 
