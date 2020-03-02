@@ -28,7 +28,7 @@ Therefore, open up `tutorial/project.clj` and edit it to look as follows:
 ```clj
 (defproject tutorial "1.0"
   :dependencies [ [org.clojure/clojure "1.8.0"]
-                  [overtone "0.10.3"] ])
+                  [overtone "0.10.5"] ])
 ```
 
 Now, to pull in the dependencies, you just need to run `lein deps` from within the project directory:
