@@ -20,3 +20,13 @@ user=> (meta #'overtone.core/metronome)
 
 or you could just grep for it.
 
+### how do I build overtone locally
+
+Sometimes you want the the latest version of overtone from the master branch.
+
+after cloning/downloading the repo, run the following to have it available on your local `.m2`:
+```
+clj -X:deps prep
+
+lein install
+```
