@@ -17,3 +17,9 @@ If you have a buffer containing audio you wish to save to disk, you can do this 
 ```clj
 (buffer-save b "~/Desktop/bong.wav") 
 ```
+
+## Recording with external audio in
+
+```clj
+(definst auidio [] (sound-in [0 1]))
+```
