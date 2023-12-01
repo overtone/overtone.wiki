@@ -1,3 +1,5 @@
+_Before installing Jack, make sure that you actually want to install Jack. If you are on a fairly up-to-date Linux system you are likely better off with PipeWire. It may already be installed and running without you having realized it. Read the [[Linux Audio Primer]] first to make an informed choice._
+
 Linux Audio Setup
 
 ```sh
