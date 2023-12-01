@@ -16,10 +16,12 @@ If you see any errors/issues/omissions, please feel free to fix/add things - we'
 * [[Installing Overtone]]
 * [[Starting a REPL]]
 * [[Connecting scsynth]]
+* [[Linx Audio Primer]]
 * [[Installing and Starting Jack]] (for Linux users)
 * [[Overtone on the Edge!]]
 * [[Overtone in emacs]]
 * [[Overtone in vim]]
+
 
 #### First steps
 * [Overtone Cheat Sheet](https://github.com/overtone/overtone/raw/master/docs/cheatsheet/overtone-cheat-sheet.pdf)
