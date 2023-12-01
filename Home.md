@@ -16,7 +16,7 @@ If you see any errors/issues/omissions, please feel free to fix/add things - we'
 * [[Installing Overtone]]
 * [[Starting a REPL]]
 * [[Connecting scsynth]]
-* [[Linx Audio Primer]]
+* [[Linux Audio Primer]]
 * [[Installing and Starting Jack]] (for Linux users)
 * [[Overtone on the Edge!]]
 * [[Overtone in emacs]]
