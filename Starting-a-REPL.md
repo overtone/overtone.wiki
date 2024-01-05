@@ -6,7 +6,7 @@ You'll know when you've entered a REPL session because the terminal prompt will 
 
 ### Firing up a REPL
 
-All instructions require you to have the working directory of your terminal set to your project directory (i.e. `tutorial`). Once you see the `user=>` prompt, try typing the Clojure form `(+ 1 2)` and press return to evaluate and return the answer `3`. This is the REPL in full action:
+All instructions require you to have the working directory of your terminal set to your project directory (i.e. `tutorial`). Once you see the `=>` prompt, try typing the Clojure form `(+ 1 2)` and press return to evaluate and return the answer `3`. This is the REPL in full action:
 
 * READ - Clojure reads the form `(+ 1 2)` as text
 * EVALUATE - Clojure does the sum `1 + 2` and resolves it to `3`
@@ -18,16 +18,16 @@ Later on we'll use this exact process to make music rather than doing basic sums
 
 
 ```sh
-$ lein repl
-user=> (+ 1 2)
+$ clj
+=> (+ 1 2)
 3
-user=>
+=>
 ```
 
-The basic command-line REPL via `clojure-maven-plugin` does not provide much of any "creature comforts" (e.g. no readline support, no command history), so you may want to explore using a better REPL via [CIDER](https://github.com/clojure-emacs/cider) (if you're an emacs fan) or [nREPL](http://github.com/clojure/tools.nrepl) (if you prefer Eclipse / [Counterclockwise](https://github.com/laurentpetit/ccw)).
+Working directly via a command line REPL like this is not very convenient. What you want instead is to write some code in a file or buffer in your editor, and then run it from there. For this you need a clojure-powered editor that knows how to start or connect to a Clojure REPL. Clojure.org has an [overview of the most popular options](https://clojure.org/guides/editors)
 
 ### What next?
 
-Learn how to [[Connect scsynth|Connecting scsynth]] then head over to [[Getting Started]] to learn how to make some crazy sounds.
+Learn how to [[Connect scsynth|Connecting scsynth]] then head over to [[Getting Started]] to learn how to make some radical sounds.
 
     
