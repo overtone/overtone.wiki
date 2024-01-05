@@ -1,6 +1,6 @@
 At this point we assume that you have [[installed Overtone|Installing Overtone]] and [[started a REPL|Starting a REPL]]. You should be in the position where you see the following on your terminal:
 
-    user=>
+    =>
 
 Clojure is sitting there waiting for your next command, silent and obediently. What shall we ask of it? Well, if we wish it to make our speakers sing out the glorious swelling flush of powerful angelic wings rushing by, we need to load up an Overtone environment and connect to an scsynth server. So, let's get cracking. However, before we get started, we need a quick chat about servers.
 
@@ -32,9 +32,7 @@ Let's summarise that:
 
 This is super easy. We simply issue the following statement to our Clojure REPL:
 
-    user=>(use 'overtone.live)
-
-NB if you're using OSX + lein and get `java.lang.Exception: Too many arguments to def (defaults.clj:4)` try specifying Clojure 1.3.0 instead of 1.2.1 and removing the old Clojure jar from the lib folder.
+    => (use 'overtone.live)
 
 Clojure will pull in all of Overtone's musical goodness, then diligently fire up an internal server process and connect to it for us. When the prompt returns, we're ready to go.
 
@@ -42,7 +40,7 @@ Clojure will pull in all of Overtone's musical goodness, then diligently fire up
 
 In order to connect to an external server we need to do two separate steps. First we need to tell Clojure to load up an Overtone environment and once we've done that we need to connect to an external server. To load up Overtone in the REPL issue:
 
-    user=>(use 'overtone.core)
+    => (use 'overtone.core)
 
 We now have access to all of Overtone's functionality, only most of it is useless without a synthesis engine to actually make sound. To connect to one we need to either connect to an already running server or we need to boot one ourselves and then connect to it. Overtone makes both of these options simple, however you need to ensure you've already manually installed SuperCollider. If not, head here: http://supercollider.sourceforge.net/ and install a version for your architecture. 
 
