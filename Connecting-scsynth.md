@@ -61,4 +61,4 @@ As mentioned, before you connect you need to choose whether you want to boot a n
 
 ### What next?
 
-Head over to [[Getting Started]] to learn how to make some crazy sounds.
+Head over to [[Getting Started]] to learn how to make some radical sounds.
