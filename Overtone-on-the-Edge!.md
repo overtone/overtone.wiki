@@ -8,7 +8,7 @@ In your `deps.edn`, instead of a Maven package version (`:mvn/version`), you can
 ;; deps.edn
 {:deps
   {overtone/overtone {:git/url "https://github.com/overtone/overtone.git"
-                      :git/sha "699ed79a335d24ca48d9aa19b8ee5aff21dc5abe"} ;; latest commit at time of writing
+                      :git/sha "699ed79a335d24ca48d9aa19b8ee5aff21dc5abe"}}} ;; latest commit at time of writing
 ```
 
 Have a look at the repository to find the SHA of the latest commit. Not that you have to use the full SHA, abbreviated versions that work with git commands don't work with `deps.edn`.
