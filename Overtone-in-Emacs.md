@@ -1,50 +1,39 @@
-For the best live coding experience in emacs, you'll want to install:
+Using Overtone from Emacs isn't different from using any other Clojure library. That said, working comfortably with Clojure from Emacs does require some packages.
 
-* Leiningen 2
-* Emacs Live
+- `clojure-mode` provides basic language level support for Clojure, like syntax highlighting
+- `cider` provides interactive programming features, like starting or connecting to a Clojure REPL, and evaluating forms inside a buffer
+- You almost certainly want some kind of structural editing support. Popular options include `paredit`, `smartparens`, and `parinfer`
+- other uesful packages include `rainbow-delimiters` (color matching parenthesis pairs), `agressive-indent`, and `expand-region`
 
+See [The bare minimum, making mayonnaise with Clojure](https://lambdaisland.com/blog/29-12-2017-the-bare-minimum-clojure-mayonnaise), and the [many guides on Clojure.org](https://clojure.org/guides/getting_started), which includes advice about REPLs, and a page about editors.
 
-### Leiningen 2
-See https://github.com/technomancy/leiningen/wiki/Upgrading
-
-    $ wget -O ~/bin/lein2 https://raw.github.com/technomancy/leiningen/preview/bin/lein
-    $ chmod 755 ~/bin/lein2
-
-### Emacs Live
-See https://github.com/overtone/emacs-live#getting-started
-
-    bash <(curl -fksSL https://raw.github.com/overtone/emacs-live/master/installer/install-emacs-live.sh)
-
-### Pulling it all together
-
-* `cd` into a directory containing a lein project which references overtone as a dependency. 
-* Fire up nrepl: `lein repl`
-
-  Look for the line `nREPL server started on port 55803`
-  Note that the actual port number may be quite different, remember yours.
-
-* Fire up Emacs
-* Connect Emacs to nrepl: `M-x cider-connect` or `M-x nrepl` (in older versions of Emacs Live)
-
-  At the `Host:` prompt, type `localhost`
-
-  When the prompt `Port:` appears, enter the nREPL port number, from above.
-
-* Fire up Overtone:
-
-```clj
-user> (use 'overtone.live)
-          _____                 __
-         / __  /_  _____  _____/ /_____  ____  ___
-        / / / / | / / _ \/ ___/ __/ __ \/ __ \/ _ \
-       / /_/ /| |/ /  __/ /  / /_/ /_/ / / / /  __/
-       \____/ |___/\___/_/   \__/\____/_/ /_/\___/
-
-                          Programmable Music. v0.9.1
-
-
-Hello User, may this be the start of a beautiful music hacking session...
-nil
-user> (demo (sin-osc))
+Once you have Emacs set up, Clojure CLI installed, and you have a `deps.edn` pointing at overtone like so:
 
 ```
+;; deps.edn
+{:deps {overtone/overtone {:mvn/version "RELEASE"}}}
+```
+
+The basic workflow is like this
+
+- open `deps.edn` in Emacs, or any `.clj` file in the same project
+- issue `cider-jack-in`, after a while a Clojure REPL buffer will pop up
+- now you can start evaluating code
+  - directly inside that REPL buffer
+  - or more usefully, inside any Clojure buffer/file within the same project
+
+So create a new file, `my_first_session.clj`
+
+```clj
+;; my_first_session.clj
+
+(use 'overtone.live)
+
+(demo (var-saw (+ 440 (* 10 (sin-osc:kr 20)))))
+```
+
+Put your cursor at the end of the line that says `(use 'overtone.live)`, and issue `cider-eval-last-sexp` (default binding: `C-x C-e`). Now keep an eye on the REPL buffer, you should see it start up Overtone and SuperCollider.
+
+Once it's ready, put your cursor at the end of the file (or anywhere after `(demo (var-saw ...))`), and do `cider-eval-last-sexp` again.
+
+Congratulations, you are live coding music!
