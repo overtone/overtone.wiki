@@ -49,4 +49,4 @@ Try grepping for the ugen name, but camelcased. `sin-osc` -> `"SinOsc"` , `env-g
 
 Sometimes you want the the latest version of overtone from the master branch.
 
-See [[Overtone on the Edge]] for how to do that.
+See [[Overtone on the Edge!]] for how to do that.
