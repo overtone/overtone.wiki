@@ -20,13 +20,33 @@ user=> (meta #'overtone.core/metronome)
 
 or you could just grep for it.
 
+### Where is UGen `xxx` defined
+
+UGens are generated from metadata specs, e.g. the `sin-osc` ugen is defined in `overtone.sc.machinery.ugen.metadata.osc` as
+
+```clj
+   {:name "SinOsc",
+    :args [{:name    "freq",
+            :default 440.0
+            :doc     "Frequency in Hertz"}
+
+           {:name    "phase"
+            :default 0.0
+            :doc     "Phase offset or modulator in radians"}
+
+           {:name    "mul"
+            :default 1.0
+            :doc     "Output will be multiplied by this value."}
+
+           {:name    "add"
+            :default 0.0
+            :doc     "This value will be added to the output."}]
+```
+
+Try grepping for the ugen name, but camelcased. `sin-osc` -> `"SinOsc"` , `env-gen` -> `EnvGen`, etc.
+
 ### how do I build overtone locally
 
 Sometimes you want the the latest version of overtone from the master branch.
 
-after cloning/downloading the repo, run the following to have it available on your local `.m2`:
-```
-clj -X:deps prep
-
-lein install
-```
+See [[Overtone on the Edge]] for how to do that.
