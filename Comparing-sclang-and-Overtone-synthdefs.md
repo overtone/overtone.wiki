@@ -85,7 +85,7 @@ If your Overtone implementation of your synth design doesn't behave similarly to
 ```
     
 * Don't trigger it!
-* Read and bind the synthdef `(def o-synthdef (:sdef help-diskout))`
+* Read and bind the synthdef `(def o-synthdef (synthdef-read (synthdef-bytes (:sdef help-diskout)))`
 
 ## Comparing synthdefs
 
