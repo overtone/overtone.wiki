@@ -8,7 +8,7 @@ First, you will need to already be somewhat familiar with the following:
 
 Besides this, there are other topics that you may wish to study in order to use Overtone effectively:
 
-* The **[SuperCollider](http://supercollider.sourceforge.net/)** audio synthesis environment. Overtone is basically a wrapper around SuperCollider, and all of the terminology and function names that it introduces are borrowed from SuperCollider itself.
+* The **[SuperCollider](https://supercollider.github.io/downloads)** audio synthesis environment. Overtone is basically a wrapper around SuperCollider, and all of the terminology and function names that it introduces are borrowed from SuperCollider itself.
 * The basics of **music theory**. There are plenty of YouTube videos you can watch.
 * The basics of **sound synthesis**.
 * **Change.** Overtone is constantly under development so it pays to keep up with the latest updates!
