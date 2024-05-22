@@ -15,7 +15,7 @@ Start by follow the instructions in the [README](https://github.com/overtone/ove
 
 - `clojure` and `clj` available (try `which clojure` or `clojure --version`)
 - `scsynth` available (try `scsynth -v`)
-- created a new empty directory, with a a file names `deps.edn`, containing the `overtone/overtone` dependency (the README will have the latest version number).
+- created a new empty directory, with a a file names `deps.edn`, containing the `overtone/overtone` dependency (the README will have the [latest version number](https://github.com/overtone/overtone/releases)).
 
 ```clj
 ;; deps.edn
