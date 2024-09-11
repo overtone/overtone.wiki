@@ -84,7 +84,7 @@ Getting back to our example, the last instrument we created played at an immutab
 We can also trigger multiple synths and kill them all with one `kill` command:
 
 ```clj
-> (definst baz [freq 440] (* 0.3 (saw freq)))
+> (definst baz [freq 440] (saw freq))
 > (baz 220)
 > (baz 660)
 > (kill baz) ; stop all running synths
