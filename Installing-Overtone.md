@@ -11,7 +11,7 @@ So to get started with Overtone you need
 
 ### Installing Clojure and SuperCollider, and initializing your project
 
-Start by follow the instructions in the [README](https://github.com/overtone/overtone/wiki#installation). You should have
+Start by follow the instructions in the [README](https://github.com/overtone/overtone/). You should have
 
 - `clojure` and `clj` available (try `which clojure` or `clojure --version`)
 - `scsynth` available (try `scsynth -v`)
