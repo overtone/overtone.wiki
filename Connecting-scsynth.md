@@ -50,14 +50,14 @@ As mentioned, before you connect you need to choose whether you want to boot a n
 
 #### Explicitly boot a server from within Overtone
 
-* call `(boot-external-server)`
+* call `(overtone.sc.server/boot-external-server)`
 
 #### Connect to a currently running server
 
 * make sure your server is running. (If you're using the standard SuperCollider distribution this will mean booting the 'localhost' server). 
 * find out which port the server is listening on (this is typically `57110` for the SuperCollider localhost server)
-* call `(connect-external-server 57110)` (replacing the port with the specific port you wish to use.)
-* If the server is on a different machine use `(connect-external-server "192.168.1.23" 57110)` substituting the appropriate hostname and port number.
+* call `(overtone.sc.server/connect-server 57110)` (replacing the port with the specific port you wish to use.)
+* If the server is on a different machine use `(overtone.sc.server/connect-server "192.168.1.23" 57110)` substituting the appropriate hostname and port number.
 
 ### What next?
 
