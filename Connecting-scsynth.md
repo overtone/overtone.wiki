@@ -2,43 +2,20 @@ At this point we assume that you have [[installed Overtone|Installing Overtone]]
 
     =>
 
-Clojure is sitting there waiting for your next command, silent and obediently. What shall we ask of it? Well, if we wish it to make our speakers sing out the glorious swelling flush of powerful angelic wings rushing by, we need to load up an Overtone environment and connect to an scsynth server. So, let's get cracking. However, before we get started, we need a quick chat about servers.
-
-
-### The Difference Between External & Internal Servers
-
-Overtone supports both internal and external instances of the SuperCollider server (fondly referred to as scsynth - for SuperCollider Synth). The internal server is good for quick setup (there are no external dependencies to install and allows fast access to server buffers for transferring sound data and using the scopes). The external server requires a separate installation of SuperCollider itself but is more robust in that crashes in the server (through malformed synth designs etc.) don't also crash the JVM (which is the case for the internal server). 
-
-Note - the internal server is not currently supported for all architecture/operating system combinations. However, the external server should work everywhere.
-
-Let's summarise that:
-
-* Internal Server
-  - Pros - Enables using the scope to visualise audio and buffers. Fast retrieval of audio buffers. Super simple to use.
-  - Cons - Crashes whole JVM when scsynth crashes, doesn't work everywhere and doesn't allow for multiple clients to connect to the same server (although you can coordinate external systems through Overtone itself)
-* External Server
-  - Pros - More robust setup - works everywhere.
-  - Cons  - No scope or fast audio buffer retrieval (although you still can access buffer data much more slowly)
+Clojure is sitting there waiting for your next command, silent and obediently. What shall we ask of it? Well, if we wish it to make our speakers sing out the glorious swelling flush of powerful angelic wings rushing by, we need to load up an Overtone environment and connect to an scsynth server. So, let's get cracking.
 
 ### OS-specific setup
 
+SuperCollider must be installed.
+
 * __Linux__ - [[Installing and Starting Jack]]
 * __Windows__ - No extra steps necessary.
-  * **Note:** If using a 64-bit version of Windows, you need to install SuperCollider manually and [connect to an external server](#connecting-to-an-external-server).
-  * If you have trouble connecting to an external server, check in TaskManager that there are no zombie `scsynth.exe` processes, since they will block the port needed for `(connect-external-server)`. You also need to start a fresh repl after a failed connection attempt.
+  * If you have trouble connecting to a server, check in TaskManager that there are no zombie `scsynth.exe` processes, since they will block the port needed for `(connect-server)`. You also need to start a fresh repl after a failed connection attempt.
 * __OS X__ - No extra steps necessary.
 
-### Connecting to an Internal Server
+### Connecting to a Server
 
-This is super easy. We simply issue the following statement to our Clojure REPL:
-
-    => (use 'overtone.live)
-
-Clojure will pull in all of Overtone's musical goodness, then diligently fire up an internal server process and connect to it for us. When the prompt returns, we're ready to go.
-
-### Connecting to an External Server
-
-In order to connect to an external server we need to do two separate steps. First we need to tell Clojure to load up an Overtone environment and once we've done that we need to connect to an external server. To load up Overtone in the REPL issue:
+In order to connect to a server we need to do two separate steps. First we need to tell Clojure to load up an Overtone environment and once we've done that we need to connect to a server. To load up Overtone in the REPL issue:
 
     => (use 'overtone.core)
 
