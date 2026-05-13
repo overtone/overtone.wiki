@@ -58,3 +58,18 @@ As is the case for audio, Pipewire sits on top of ALSA, and replaces JACK in a b
 
 ## JVM
 
+The [javax.sound.midi package](https://docs.oracle.com/javase/8/docs/api/javax/sound/midi/package-summary.html) is the built-in way to deal with MIDI in Java/Clojure. It is pluggable, it looks on the class path for service providers which implement the right SPI (Service Provider Interface). For Linux there is a built-in SPI, based on ALSA Rawmidi. This means you get all the limitations of ALSA Rawmidi: exclusive device access, and no routing, unless you use virmidi or other bridge solutions. It also means that JVM applications don't show up in patchbay tools.
+
+There are however a few alternatives.
+
+[JNAJack](https://github.com/jaudiolibs/jnajack) makes the JACK client libraries directly accessible to the JVM. This way you can write your own JACK clients, handling both Audio, MIDI, and timecode signals. This is unonnected to javax.sound.midi, it's its own thing. The processing model is callback based, so it's a bit more tedious to work with, but it integrates flawlessly with other JACK/Pipewire software.
+
+[casa.squid.jack](https://github.com/squidcasa/casa.squid.jack) is a Clojure wrapper around JNAJack, providing a more convenient and idiomatic way to write Jack clients for clojure
+
+[jack-midi-spi](https://github.com/squidcasa/jack-midi-spi) is a javax.sound.midi SPI backed by JACK. It will show itself as a JACK client with default ports that you can connect to, and read/write to/from from Java/Clojure.
+
+## Overtone
+
+Overtone contains MIDI reading and writing facilities on top of javax.sound.midi. It will automatically open any devices at startup, and convert any messages it receives into Overtone events. It's not terribly well documented, but you find examples of use in the Overtone source tree. The main namespaces are `overtone.midi` (lower level) and `overtone.studio.midi` (higher level).
+
+Since it uses javax.sound.midi, it normally uses the ALSA Rawmidi device, with all its limitations. That practically means that Overtone will not show up in your MIDI patchbay. Either use the bridge devices provided by Pipewire (or by a2jmidid/snd-virmidi if not yet on Pipewire), or use the jack-midi-spi.
