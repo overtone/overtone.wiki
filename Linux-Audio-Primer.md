@@ -223,3 +223,7 @@ If you're hearing a clear middle A sine wave sound, then you're good. SuperColli
 So use your Jack patch bay of choice to test that. I like using `qpwgraph`, but you may have to install that one from source. Patchance is one that's available in Ubuntu repos.
 
 Connect SuperCollider output 1 and 2 to your audio device, and you should start hearding sound. Now that you've confirmed that SuperCollider is working you can move on to Overtone.
+
+## See Also
+
+- [[Linux JVM MIDI Primer]]
